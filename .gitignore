@@ -72,3 +72,7 @@ tfplan
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+
+# python bytecode from the engagement tooling
+__pycache__/
+*.pyc
